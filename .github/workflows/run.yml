@@ -1,0 +1,23 @@
+name: seal-recovery
+on: workflow_dispatch
+concurrency: {group: seal, cancel-in-progress: true}
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      max-parallel: 2
+      fail-fast: false
+      matrix:
+        mode: [trunc, full]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: |
+          mkdir -p out
+          for k in 0 20 40; do
+            python -I src/seal_recovery.py --mode ${{ matrix.mode }} --anchors $k --restarts 2 --iters 250000 --out out/seal_${{ matrix.mode }}_a$k.json >> out/log_${{ matrix.mode }}.txt
+          done
+      - uses: actions/upload-artifact@v4
+        with: {name: res-${{ matrix.mode }}, path: out/}
