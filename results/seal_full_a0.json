@@ -1,0 +1,36 @@
+{
+ "args": {
+  "mode": "full",
+  "tokens": 12870,
+  "anchors": 0,
+  "restarts": 2,
+  "iters": 250000,
+  "lm_lines": 150000,
+  "seed": 20261207,
+  "init": "freq",
+  "out": "out/seal_full_a0.json"
+ },
+ "n_texts": 1464,
+ "n_tokens": 12874,
+ "n_sign_types": 488,
+ "tokens_per_sign": 26.381147540983605,
+ "mean_len": 8.793715846994536,
+ "runs": [
+  {
+   "restart": 0,
+   "found_score": -86427.4080039354,
+   "true_score": -50763.397985255004,
+   "found_beats_true": false,
+   "acc_free_tokens": 0.01537983532701569,
+   "acc_all_tokens": 0.01537983532701569
+  },
+  {
+   "restart": 1,
+   "found_score": -88890.15821771297,
+   "true_score": -50763.397985255004,
+   "found_beats_true": false,
+   "acc_free_tokens": 0.030526642846046295,
+   "acc_all_tokens": 0.030526642846046295
+  }
+ ]
+}

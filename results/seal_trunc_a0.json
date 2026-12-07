@@ -1,0 +1,36 @@
+{
+ "args": {
+  "mode": "trunc",
+  "tokens": 12870,
+  "anchors": 0,
+  "restarts": 2,
+  "iters": 250000,
+  "lm_lines": 150000,
+  "seed": 20261207,
+  "init": "freq",
+  "out": "out/seal_trunc_a0.json"
+ },
+ "n_texts": 2937,
+ "n_tokens": 12871,
+ "n_sign_types": 467,
+ "tokens_per_sign": 27.5610278372591,
+ "mean_len": 4.382362955396664,
+ "runs": [
+  {
+   "restart": 0,
+   "found_score": -86449.24063269592,
+   "true_score": -61129.90113610358,
+   "found_beats_true": false,
+   "acc_free_tokens": 0.011654106130059825,
+   "acc_all_tokens": 0.011654106130059825
+  },
+  {
+   "restart": 1,
+   "found_score": -86744.53780881854,
+   "true_score": -61129.90113610358,
+   "found_beats_true": false,
+   "acc_free_tokens": 0.004972418615492192,
+   "acc_all_tokens": 0.004972418615492192
+  }
+ ]
+}

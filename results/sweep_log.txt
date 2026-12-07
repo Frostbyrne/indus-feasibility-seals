@@ -1,0 +1,12 @@
+full 12870 anchors 0 restart 0 acc(free) 0.015 found -86427 true -50763
+full 12870 anchors 0 restart 1 acc(free) 0.031 found -88890 true -50763
+full 12870 anchors 20 restart 0 acc(free) 0.203 found -68471 true -50763
+full 12870 anchors 20 restart 1 acc(free) 0.132 found -70357 true -50763
+full 12870 anchors 40 restart 0 acc(free) 0.399 found -60849 true -50763
+full 12870 anchors 40 restart 1 acc(free) 0.362 found -60742 true -50763
+trunc 12870 anchors 0 restart 0 acc(free) 0.012 found -86449 true -61130
+trunc 12870 anchors 0 restart 1 acc(free) 0.005 found -86745 true -61130
+trunc 12870 anchors 20 restart 0 acc(free) 0.269 found -73954 true -61130
+trunc 12870 anchors 20 restart 1 acc(free) 0.352 found -72762 true -61130
+trunc 12870 anchors 40 restart 0 acc(free) 0.368 found -68750 true -61130
+trunc 12870 anchors 40 restart 1 acc(free) 0.326 found -69310 true -61130

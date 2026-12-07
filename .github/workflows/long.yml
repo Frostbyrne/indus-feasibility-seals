@@ -1,0 +1,20 @@
+name: seal-long
+on:
+  workflow_dispatch:
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: long search, no anchors
+        run: |
+          mkdir -p out
+          timeout 1560 python -I src/seal_recovery.py --mode trunc --anchors 0 --restarts 1 --iters 1500000 --out out/seal_trunc_a0_long.json > out/log_long.txt || true
+      - uses: actions/upload-artifact@v4
+        with:
+          name: res-long
+          path: out/
