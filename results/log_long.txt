@@ -1,0 +1,1 @@
+trunc 12870 anchors 0 restart 0 acc(free) 0.015 found -84533 true -61130
