@@ -1,5 +1,7 @@
 # Could the Indus script be deciphered phonetically from its corpus? A test on real seal legends
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25011782.svg)](https://doi.org/10.5281/zenodo.25011782)
+
 Indus inscriptions are short seal texts: Mahadevan's 1977 corpus, via toddcolsen/indus_script, has 2,906 texts,
 12,870 legible tokens, 417 sign types and a mean length of 4.47 signs. Many "decipherments" assign sound values and
 read the texts in a candidate language. Before asking whether any such key is right, ask whether a key could be
